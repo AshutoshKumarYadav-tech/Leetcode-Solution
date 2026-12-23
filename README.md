@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/AshutoshKumarYadav-tech/Leetcode-Solution/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/AshutoshKumarYadav-tech/Leetcode-Solution/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/AshutoshKumarYadav-tech/Leetcode-Solution/tree/master/0049-group-anagrams) |
+| [0051-n-queens](https://github.com/AshutoshKumarYadav-tech/Leetcode-Solution/tree/master/0051-n-queens) |
 | [0152-maximum-product-subarray](https://github.com/AshutoshKumarYadav-tech/Leetcode-Solution/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/AshutoshKumarYadav-tech/Leetcode-Solution/tree/master/0198-house-robber) |
 | [0209-minimum-size-subarray-sum](https://github.com/AshutoshKumarYadav-tech/Leetcode-Solution/tree/master/0209-minimum-size-subarray-sum) |
@@ -476,6 +477,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/AshutoshKumarYadav-tech/Leetcode-Solution/tree/master/0022-generate-parentheses) |
 | [0046-permutations](https://github.com/AshutoshKumarYadav-tech/Leetcode-Solution/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/AshutoshKumarYadav-tech/Leetcode-Solution/tree/master/0051-n-queens) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -510,4 +512,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/AshutoshKumarYadav-tech/Leetcode-Solution/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/AshutoshKumarYadav-tech/Leetcode-Solution/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
